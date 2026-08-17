@@ -25,8 +25,6 @@ The repository is private because real learner data runs through it. I'm glad to
 | [**ChatBot2023**](https://github.com/horotat/ChatBot2023) · Python | The LLM chatbot behind *Personalized Language Learning with an LLM Chatbot* — immediate vs. delayed corrective feedback, studied with university students in Czechia. |
 | [**Card-Game-21**](https://github.com/horotat/Card-Game-21) · Kotlin | The Furhat robot skill for *I Learn Better Alone!* (HRI '23) — collaborative vs. individual word learning with child and adult robot personas. |
 | [**curiosity**](https://github.com/lgelderloos/curiosity) · Python | Curious word-learning models from *Active Word Learning through Self-supervision* (CogSci 2020), co-authored at Tilburg University — canonical archive maintained by Lieke Gelderloos. |
-| [**analyze-GQS**](https://github.com/horotat/analyze-GQS) · R | A small tool other HRI researchers can reuse: scoring and analysis for the Godspeed Questionnaire Series. |
-| [**publications**](https://github.com/horotat/publications) · TeX | The running list, kept in sync with [ORCID](https://orcid.org/0000-0001-7890-936X). |
 
 ### Research
 
